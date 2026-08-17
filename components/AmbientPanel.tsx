@@ -146,7 +146,7 @@ export default function AmbientPanel({
               textAlign: "center",
             }}
           >
-            শব্দ রিসেট করুন
+            রিসেট করুন
           </button>
         </div>
       )}
