@@ -26,6 +26,7 @@ export default function TongApp() {
   const [ambientVols, setAmbientVols] = useState<Record<string, number>>({});
   const [ambientExpanded, setAmbientExpanded] = useState(false);
   const [audioError, setAudioError] = useState<string | null>(null);
+  const [engineLive, setEngineLive] = useState(false);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const mood = getMood(moodSlug);
@@ -92,7 +93,7 @@ export default function TongApp() {
     }));
     engine.crossfadeTo(beds, 4);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [moodSlug, entered, ambientOn]);
+  }, [moodSlug, entered, ambientOn, engineLive]);
 
   // "Should the newly loaded track start playing?" — set when the user skips or
   // a track ends. React state never claims playback that hasn't happened yet.
@@ -148,9 +149,48 @@ export default function TongApp() {
     setCurrent(sec);
   }, []);
 
+  // Returning visitors skip the entry curtain (hasEntered is saved), which used
+  // to mean onEnter never ran, getEngine().init() never ran, and no AudioContext
+  // ever existed — so the ambient sliders moved but produced silence on every
+  // visit after the first. Browsers only allow an AudioContext to start inside a
+  // user gesture, so we arm a one-shot listener on the first interaction of any
+  // kind and start (or resume) the engine there.
+  useEffect(() => {
+    if (!entered) return; // the curtain's own tap already handles first visits
+
+    const engine = getEngine();
+    if (engine.isRunning()) return;
+
+    const start = () => {
+      engine.init();
+      if (engine.isRunning()) {
+        setEngineLive(true); // re-runs the crossfade effect so beds actually start
+        detach();
+      }
+    };
+    const detach = () => {
+      ["pointerdown", "touchstart", "keydown", "click"].forEach((ev) =>
+        window.removeEventListener(ev, start)
+      );
+    };
+    ["pointerdown", "touchstart", "keydown", "click"].forEach((ev) =>
+      window.addEventListener(ev, start, { passive: true })
+    );
+
+    // Some browsers allow it immediately if the tab already has activation.
+    engine.init();
+    if (engine.isRunning()) {
+      setEngineLive(true);
+      detach();
+    }
+
+    return detach;
+  }, [entered]);
+
   const onEnter = useCallback(() => {
     setEntered(true);
     getEngine().init(); // ambient needs the gesture; music waits for the button
+    setEngineLive(getEngine().isRunning());
     if (prefs) {
       const p = { ...prefs, hasEntered: true };
       setPrefs(p);
