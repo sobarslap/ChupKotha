@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8B45C"/>
+      <stop offset="100%" stop-color="#C77B32"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#2B1D12"/>
+  <rect x="3" y="3" width="58" height="58" rx="12" fill="url(#g)"/>
+  <text x="32" y="46" font-family="Baloo Da 2, Hind Siliguri, sans-serif"
+        font-size="38" font-weight="700" fill="#2B1D12"
+        text-anchor="middle">চু</text>
+</svg>

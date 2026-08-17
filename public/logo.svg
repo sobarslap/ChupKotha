@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" width="250" height="64">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8B45C"/>
+      <stop offset="100%" stop-color="#C77B32"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="url(#lg)"/>
+  <text x="32" y="46" font-family="Baloo Da 2, Hind Siliguri, sans-serif"
+        font-size="36" font-weight="700" fill="#2B1D12" text-anchor="middle">চু</text>
+  <text x="76" y="34" font-family="Baloo Da 2, Hind Siliguri, sans-serif"
+        font-size="26" font-weight="600" fill="#F4E4C9">চুপকথা</text>
+  <text x="77" y="52" font-family="Hind Siliguri, sans-serif"
+        font-size="11.5" fill="#C9A878" letter-spacing="0.5">চুপি চুপি, একটা গান</text>
+</svg>

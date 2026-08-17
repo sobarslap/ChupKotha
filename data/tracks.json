@@ -1,0 +1,226 @@
+[
+  {
+    "id": "local-1",
+    "title": "Amar Sonar Mayna Pakhi",
+    "artist": "Arnob",
+    "audioUrl": "/audio/Arnob_-_3._Amar_Sonar_Mayna_Pakhi_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "tong"
+  },
+  {
+    "id": "local-2",
+    "title": "Hariye Giyechi",
+    "artist": "Arnob",
+    "audioUrl": "/audio/Arnob_-_Hariye_Giyechi_music.com.bd_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "cox"
+  },
+  {
+    "id": "local-3",
+    "title": "Hok kolorob",
+    "artist": "Arnob",
+    "audioUrl": "/audio/Arnob_-_Hok_kolorob_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "borsha"
+  },
+  {
+    "id": "local-4",
+    "title": "Majhe Majhe Tabo Dekha Pai",
+    "artist": "Arnob",
+    "audioUrl": "/audio/Arnob_-_Majhe_Majhe_Tabo_Dekha_Pai_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "raat"
+  },
+  {
+    "id": "local-5",
+    "title": "Shey Jey Boshe Ache",
+    "artist": "Arnob",
+    "audioUrl": "/audio/Arnob_-_Shey_Jey_Boshe_Ache_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "tong"
+  },
+  {
+    "id": "local-6",
+    "title": "Tomar Jonno",
+    "artist": "Arnob",
+    "audioUrl": "/audio/Arnob_-_Tomar_Jonno_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "cox"
+  },
+  {
+    "id": "local-7",
+    "title": "Poth Chola",
+    "artist": "ArtCell",
+    "audioUrl": "/audio/ArtCell_-_Poth_Chola_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "borsha"
+  },
+  {
+    "id": "local-8",
+    "title": "Dhushor Shomoy",
+    "artist": "Artcell",
+    "audioUrl": "/audio/Artcell_-_Dhushor_Shomoy_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "raat"
+  },
+  {
+    "id": "local-9",
+    "title": "Ei Bidaye",
+    "artist": "Artcell",
+    "audioUrl": "/audio/Artcell_-_Ei_Bidaye_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "tong"
+  },
+  {
+    "id": "local-10",
+    "title": "Obosh Onuvutir Deyal",
+    "artist": "Artcell",
+    "audioUrl": "/audio/Artcell_-_Obosh_Onuvutir_Deyal_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "cox"
+  },
+  {
+    "id": "local-11",
+    "title": "Anmone Quietly",
+    "artist": "Aurthohin",
+    "audioUrl": "/audio/Aurthohin_-_Anmone_Quietly_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "borsha"
+  },
+  {
+    "id": "local-12",
+    "title": "Chaite Paro 2",
+    "artist": "Aurthohin",
+    "audioUrl": "/audio/Aurthohin_-_Chaite_Paro_2_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "raat"
+  },
+  {
+    "id": "local-13",
+    "title": "Din Gelo",
+    "artist": "Habib Wahid",
+    "audioUrl": "/audio/Habib_Wahid_-_Din_Gelo_bengali-.com_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "tong"
+  },
+  {
+    "id": "local-14",
+    "title": "Ami Tomar Moner Vitor",
+    "artist": "Habib Wahid Nancy",
+    "audioUrl": "/audio/Habib_Wahid_Nancy_-_Ami_Tomar_Moner_Vitor_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "cox"
+  },
+  {
+    "id": "local-15",
+    "title": "Prithibir Joto SukhBangla Song 2017",
+    "artist": "Habib Wahid Nancy",
+    "audioUrl": "/audio/Habib_Wahid_Nancy_-_Prithibir_Joto_SukhBangla_Song_2017_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "borsha"
+  },
+  {
+    "id": "local-16",
+    "title": "Isd",
+    "artist": "Indalo",
+    "audioUrl": "/audio/Indalo_-_Isd_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "raat"
+  },
+  {
+    "id": "local-17",
+    "title": "Asha",
+    "artist": "Popeye",
+    "audioUrl": "/audio/Popeye_-_Asha_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "tong"
+  },
+  {
+    "id": "local-18",
+    "title": "Bishonno Shundor",
+    "artist": "Popeye Bangladesh",
+    "audioUrl": "/audio/Popeye_Bangladesh_-_Bishonno_Shundor_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "cox"
+  },
+  {
+    "id": "local-19",
+    "title": "Prematal",
+    "artist": "Tahsan",
+    "audioUrl": "/audio/Tahsan_-_Prematal_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "borsha"
+  },
+  {
+    "id": "local-20",
+    "title": "Asha",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_-_Asha_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "raat"
+  },
+  {
+    "id": "local-21",
+    "title": "Boshe Aachi",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_-_Boshe_Aachi_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "tong"
+  },
+  {
+    "id": "local-22",
+    "title": "Dhup Chaya",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_-_Dhup_Chaya_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "cox"
+  },
+  {
+    "id": "local-23",
+    "title": "Jotodure",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_-_Jotodure_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "borsha"
+  },
+  {
+    "id": "local-24",
+    "title": "Tomake",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_-_Tomake_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "raat"
+  },
+  {
+    "id": "local-25",
+    "title": "Na",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_aimraj.com_-_Na_aimraj.com_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "tong"
+  },
+  {
+    "id": "local-26",
+    "title": "Protikkha",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_aimraj.com_-_Protikkha_aimraj.com_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "cox"
+  },
+  {
+    "id": "local-27",
+    "title": "Purnota",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_aimraj.com_-_Purnota_aimraj.com_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "borsha"
+  },
+  {
+    "id": "local-28",
+    "title": "Rupkotha",
+    "artist": "Warfaze",
+    "audioUrl": "/audio/Warfaze_aimraj.com_-_Rupkotha_aimraj.com_%28mp3.pm%29.mp3",
+    "source": "local",
+    "mood": "raat"
+  }
+]
