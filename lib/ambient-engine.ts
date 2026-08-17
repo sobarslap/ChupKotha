@@ -3,27 +3,27 @@
 // volumes are independent and can be ramped smoothly. Music is handled
 // separately by a plain <audio> element — the two never touch, so the
 // radio can go quiet while the rain keeps falling.
- 
+
 export interface LayerHandle {
   id: string;
   gain: GainNode;
   source: AudioBufferSourceNode | null;
   loaded: boolean;
 }
- 
+
 export class AmbientEngine {
   private ctx: AudioContext | null = null;
   private master: GainNode | null = null;
   private layers = new Map<string, LayerHandle>();
   private buffers = new Map<string, AudioBuffer>();
   private enabled = true;
- 
+
   // Call from a user gesture (the entry tap) so the context is allowed to start.
   /** True once an AudioContext exists and is actually running. */
   isRunning() {
     return !!this.ctx && this.ctx.state === "running";
   }
- 
+
   /** Safe to call repeatedly; resumes a suspended context. */
   init() {
     if (this.ctx) {
@@ -42,16 +42,16 @@ export class AmbientEngine {
     this.master.gain.value = 1.5;
     this.master.connect(this.ctx.destination);
   }
- 
+
   setEnabled(on: boolean) {
     this.enabled = on;
     if (!on) this.stopAll(0.4);
   }
- 
+
   isEnabled() {
     return this.enabled;
   }
- 
+
   private async loadBuffer(url: string): Promise<AudioBuffer | null> {
     if (!this.ctx) return null;
     if (this.buffers.has(url)) return this.buffers.get(url)!;
@@ -66,37 +66,37 @@ export class AmbientEngine {
       return null; // missing ambient file — skip that layer, app still works
     }
   }
- 
+
   // Start a single looping layer at volume 0, then fade to target.
   async startLayer(id: string, url: string, volume0to100: number, fadeSec = 4) {
     if (!this.ctx || !this.master || !this.enabled) return;
     if (this.ctx.state === "suspended") await this.ctx.resume();
- 
+
     const buf = await this.loadBuffer(url);
     if (!buf) return;
- 
+
     // tear down any existing layer with this id
     this.stopLayer(id, 0);
- 
+
     const gain = this.ctx.createGain();
     gain.gain.value = 0;
     gain.connect(this.master);
- 
+
     const source = this.ctx.createBufferSource();
     source.buffer = buf;
     source.loop = true;
     source.connect(gain);
     source.start();
- 
+
     const target = Math.max(0, Math.min(1, volume0to100 / 100));
     const now = this.ctx.currentTime;
     gain.gain.cancelScheduledValues(now);
     gain.gain.setValueAtTime(0, now);
     gain.gain.linearRampToValueAtTime(target, now + fadeSec);
- 
+
     this.layers.set(id, { id, gain, source, loaded: true });
   }
- 
+
   // Adjust a live layer's volume (slider drag). Short smoothing so it isn't zippery.
   setLayerVolume(id: string, volume0to100: number) {
     if (!this.ctx) return;
@@ -107,7 +107,7 @@ export class AmbientEngine {
     layer.gain.gain.cancelScheduledValues(now);
     layer.gain.gain.linearRampToValueAtTime(target, now + 0.15);
   }
- 
+
   stopLayer(id: string, fadeSec = 1) {
     if (!this.ctx) return;
     const layer = this.layers.get(id);
@@ -126,11 +126,11 @@ export class AmbientEngine {
     }, fadeSec * 1000 + 100);
     this.layers.delete(id);
   }
- 
+
   stopAll(fadeSec = 2) {
     Array.from(this.layers.keys()).forEach((id) => this.stopLayer(id, fadeSec));
   }
- 
+
   // Crossfade from the current bed set to a new one.
   async crossfadeTo(
     beds: { id: string; url: string; volume: number }[],
@@ -142,11 +142,10 @@ export class AmbientEngine {
     }
   }
 }
- 
+
 // module-level singleton so the engine survives re-renders
 let _engine: AmbientEngine | null = null;
 export function getEngine(): AmbientEngine {
   if (!_engine) _engine = new AmbientEngine();
   return _engine;
 }
- 
