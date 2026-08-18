@@ -44,8 +44,8 @@ export const MOODS: Mood[] = [
     defaultStartHour: 17,
     defaultEndHour: 24,
     ambient: [
-      { id: "street", label: "রাস্তা", audioUrl: amb("street.mp3"), defaultVolume: 81 },
-      { id: "chatter", label: "আড্ডা", audioUrl: amb("chatter.mp3"), defaultVolume: 60 },
+      { id: "street", label: "রাস্তা", audioUrl: amb("street.mp3"), defaultVolume: 13 },
+      { id: "chatter", label: "আড্ডা", audioUrl: amb("chatter.mp3"), defaultVolume:13 },
     ],
   },
   {
@@ -67,8 +67,8 @@ export const MOODS: Mood[] = [
     defaultStartHour: 6,
     defaultEndHour: 17,
     ambient: [
-      { id: "waves", label: "ঢেউ", audioUrl: amb("waves.mp3"), defaultVolume: 85 },
-      { id: "wind", label: "বাতাস", audioUrl: amb("wind.mp3"), defaultVolume: 60 },
+      { id: "waves", label: "ঢেউ", audioUrl: amb("waves.mp3"), defaultVolume: 15 },
+      { id: "wind", label: "বাতাস", audioUrl: amb("wind.mp3"), defaultVolume: 15 },
     ],
   },
   {
@@ -90,8 +90,8 @@ export const MOODS: Mood[] = [
     defaultStartHour: -1, // weather-triggered, no fixed hours
     defaultEndHour: -1,
     ambient: [
-      { id: "rain", label: "বৃষ্টি", audioUrl: amb("rain.mp3"), defaultVolume: 81 },
-      { id: "thunder", label: "বজ্র", audioUrl: amb("thunder.mp3"), defaultVolume: 54 },
+      { id: "rain", label: "বৃষ্টি", audioUrl: amb("rain.mp3"), defaultVolume:11 },
+      { id: "thunder", label: "বজ্র", audioUrl: amb("thunder.mp3"), defaultVolume: 11 },
     ],
   },
   {
@@ -113,8 +113,8 @@ export const MOODS: Mood[] = [
     defaultStartHour: 0,
     defaultEndHour: 6,
     ambient: [
-      { id: "traffic", label: "দূরের শহর", audioUrl: amb("traffic.mp3"), defaultVolume: 74 },
-      { id: "wind", label: "বাতাস", audioUrl: amb("wind.mp3"), defaultVolume: 47 },
+      { id: "traffic", label: "দূরের শহর", audioUrl: amb("traffic.mp3"), defaultVolume: 14 },
+      { id: "wind", label: "বাতাস", audioUrl: amb("wind.mp3"), defaultVolume: 14 },
     ],
   },
 ];
